@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TES KERJA\\JwtAuthDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|d:\\tes kerja\\jwtauthdemo\\jwtauthdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|solutionrelative:jwtauthdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|d:\\tes kerja\\jwtauthdemo\\jwtauthdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|solutionrelative:jwtauthdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|d:\\tes kerja\\jwtauthdemo\\jwtauthdemo\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|solutionrelative:jwtauthdemo\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|d:\\tes kerja\\jwtauthdemo\\jwtauthdemo\\jwtauthdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|solutionrelative:jwtauthdemo\\jwtauthdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|d:\\tes kerja\\jwtauthdemo\\jwtauthdemo\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|solutionrelative:jwtauthdemo\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|d:\\tes kerja\\jwtauthdemo\\jwtauthdemo\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DAA9203-4275-4057-BCF1-8A7D936916B5}|JwtAuthDemo\\JwtAuthDemo.csproj|solutionrelative:jwtauthdemo\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JwtAuthDemo",
+              "DocumentMoniker": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\JwtAuthDemo.csproj",
+              "RelativeDocumentMoniker": "JwtAuthDemo\\JwtAuthDemo.csproj",
+              "ToolTip": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\JwtAuthDemo.csproj",
+              "RelativeToolTip": "JwtAuthDemo\\JwtAuthDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-25T07:35:46.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "JwtAuthDemo\\Controllers\\TestController.cs",
+              "ToolTip": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\Controllers\\TestController.cs",
+              "RelativeToolTip": "JwtAuthDemo\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T07:34:18.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "JwtAuthDemo\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "JwtAuthDemo\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwDAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T07:33:45.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "JwtAuthDemo\\Models\\LoginRequest.cs",
+              "ToolTip": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "JwtAuthDemo\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T07:33:11.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\Program.cs",
+              "RelativeDocumentMoniker": "JwtAuthDemo\\Program.cs",
+              "ToolTip": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\Program.cs",
+              "RelativeToolTip": "JwtAuthDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T07:32:03.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "JwtAuthDemo\\appsettings.json",
+              "ToolTip": "D:\\TES KERJA\\JwtAuthDemo\\JwtAuthDemo\\appsettings.json",
+              "RelativeToolTip": "JwtAuthDemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T07:31:43.375Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
